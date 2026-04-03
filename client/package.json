@@ -18,7 +18,7 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
-  "proxy": "http://localhost:5002",
+  "proxy": "https://finance-1-m5d4.onrender.com",
   "eslintConfig": {
     "extends": ["react-app"]
   },
